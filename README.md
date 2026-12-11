@@ -48,13 +48,14 @@ Ziyaretçilerin ad, telefon, hizmet, tarih ve saat bilgilerini girerek WhatsApp 
 
 ## Ekran Görüntüleri
 
-Aşağıdaki bölümde projenin ana sayfa, galeri ve randevu ekran görüntüleri yer alacaktır.
+![Ana Sayfa]<img width="1908" height="987" alt="anasayfa" src="https://github.com/user-attachments/assets/31d7b5b4-482d-4a14-a242-a47f3b61c0a3" />
 
-![Ana Sayfa](image/anasayfa.png)
 
-![Galeri](image/galeri.png)
+![Galeri]<img width="1908" height="982" alt="galeri" src="https://github.com/user-attachments/assets/63bb8ba4-0e12-4fb9-80fe-73e42c4c790e" />
 
-![Randevu](image/randevu.png)
+
+![Randevu]<img width="1906" height="983" alt="randevu" src="https://github.com/user-attachments/assets/a45c1505-9079-466d-88e7-1a8c95e0078d" />
+
 
 ## Kullanılan Kaynaklar
 
