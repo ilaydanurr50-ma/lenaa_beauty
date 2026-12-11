@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Randevu Al | Lena Beauty</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="announcement">LENA BEAUTY — YOUR BEAUTY JOURNEY STARTS HERE.</div>
+
+    <header class="header">
+        <a href="index.html" class="logo">LENA <span>BEAUTY STUDIO</span></a>
+
+        <nav class="navigation">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="index.html#services">Hizmetler</a>
+            <a href="gallery.html">Galeri</a>
+            <a href="index.html#contact">İletişim</a>
+        </nav>
+
+        <a href="gallery.html" class="header-cta">GALERİ ↗</a>
+    </header>
+
+    <main class="booking-page">
+
+        <div class="booking-heading">
+            <span class="eyebrow">LENA BEAUTY APPOINTMENT</span>
+            <h1>Kendinize özel bir <em>zaman ayırın.</em></h1>
+            <p>Size en uygun bakım deneyimini seçerek randevu talebinizi oluşturun.</p>
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Adınız Soyadınız</label>
+                    <input type="text" id="customerName" placeholder="Adınız ve soyadınız" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Telefon Numaranız</label>
+                    <input type="tel" id="customerPhone" placeholder="05XX XXX XX XX" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Almak İstediğiniz Hizmet</label>
+                <select id="service" required>
+                    <option value="">Hizmet seçiniz</option>
+                    <option>Cilt Bakımı</option>
+                    <option>Güzellik Uygulamaları</option>
+                    <option>Kişisel Bakım</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Tercih Ettiğiniz Tarih</label>
+                    <input type="date" id="appointmentDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Tercih Ettiğiniz Saat</label>
+                    <select id="appointmentTime" required>
+                        <option value="">Saat seçiniz</option>
+                        <option>10:00</option>
+                        <option>11:00</option>
+                        <option>12:00</option>
+                        <option>13:00</option>
+                        <option>14:00</option>
+                        <option>15:00</option>
+                        <option>16:00</option>
+                        <option>17:00</option>
+                        <option>18:00</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Eklemek İstedikleriniz</label>
+                <textarea id="customerNote" placeholder="Varsa notunuzu yazabilirsiniz..."></textarea>
+            </div>
+
+            <button type="submit" class="booking-submit">
+                WHATSAPP ÜZERİNDEN RANDEVU TALEBİ GÖNDER →
+            </button>
+
+            <p class="booking-note">
+                Talebiniz işletmeye iletilecek, randevunuz işletmenin
+                onayıyla kesinleşecektir.
+            </p>
+
+        </form>
+    </main>
+
+    <footer>
+        <div class="footer-brand">
+            <div class="logo">LENA <span>BEAUTY STUDIO</span></div>
+            <p>Beauty is an art. Make it yours.</p>
+        </div>
+        <div class="footer-column">
+            <h4>KEŞFET</h4>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="gallery.html">Galeri</a>
+        </div>
+        <div class="footer-column">
+            <h4>İLETİŞİM</h4>
+            <a href="index.html#contact">Bize Ulaşın</a>
+        </div>
+        <div class="footer-bottom">© 2026 LENA BEAUTY. TÜM HAKLARI SAKLIDIR.</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
